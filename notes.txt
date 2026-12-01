@@ -1,0 +1,2 @@
+Git is a version control system.
+GitHub stores Git repositories online.
