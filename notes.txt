@@ -1,2 +1,3 @@
-Git is a version control system.
+Git tracks changes to project files and records their history.
 GitHub stores Git repositories online.
+Branches allow independent changes before merging.
