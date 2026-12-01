@@ -1,2 +1,2 @@
-Git is a version control system.
+Git tracks changes to project files.
 GitHub stores Git repositories online.
