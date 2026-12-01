@@ -1,2 +1,2 @@
-Git records the history of project changes.
+Git tracks changes to project files and records their history.
 GitHub stores Git repositories online.
